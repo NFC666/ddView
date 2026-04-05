@@ -1,0 +1,5 @@
+enum DrawingSource {
+  local,
+  network,
+
+}
